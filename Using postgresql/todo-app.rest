@@ -1,0 +1,23 @@
+### -------PAGINA PRINCIPAL-------
+### GET / para ver la página principal
+GET http://localhost:3000/
+
+
+### -------authRoutes-------
+### Registro de usuario
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "username": "alejo@gmail.com",
+    "password": "1234567"
+}
+
+### Login de usuario
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "username": "alejo@gmail.com",
+    "password": "1234567"
+}

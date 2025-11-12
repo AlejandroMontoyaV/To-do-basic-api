@@ -1,0 +1,25 @@
+### TEST GET / WEB ENDPOINT
+GET http://localhost:3000/
+
+### TEST GET / DASHBOARD ENDPOINT
+GET http://localhost:3000/dashboard
+
+### TEST GET /api/data API ENDPOINT
+GET http://localhost:3000/api/data
+
+### TEST POST /api/data API ENDPOINT para añadir datos
+POST http://localhost:3000/api/data
+Content-Type: application/json
+
+{
+    "name": "Ana"
+}
+
+
+### TEST POST /api/data API ENDPOINT para quitar datos
+DELETE  http://localhost:3000/api/data
+Content-Type: application/json
+
+{
+    "name": "Ana"
+}
